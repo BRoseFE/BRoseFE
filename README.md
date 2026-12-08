@@ -10,7 +10,7 @@
   <a href="https://roserootstemplates.store">
     <img src="https://img.shields.io/badge/Rose_Roots_Templates-Live_Application-B76E79?style=flat-square&logo=react&logoColor=white" alt="Rose Roots Templates">
   </a>
-  <a href="https://raw.githubusercontent.com/BRoseFE/resume/main/Branson_Rose_Front_End_Developer.pdf">
+  <a href="https://github.com/BRoseFE/resume/blob/main/Branson_Rose_Full_Stack_Developer.pdf">
     <img src="https://img.shields.io/badge/Resume-PDF-7C3AED?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume">
   </a>
 </p>
